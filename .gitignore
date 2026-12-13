@@ -1,0 +1,11 @@
+# Downloaded benchmark files (run scripts/download_data.py) and the trained model
+data/KDD*.txt
+models/
+__pycache__/
+*.pyc
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.ipynb_checkpoints/
+.DS_Store
